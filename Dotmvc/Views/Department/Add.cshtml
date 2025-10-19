@@ -1,0 +1,23 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Add Department";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">Add Department</h2>
+
+    <form method="post" action="/Department/SaveAdd">
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name</label>
+            <input name="Name" id="Name" value="@Model?.Name" type="text" class="form-control" required />
+        </div>
+
+        <div class="mb-3">
+            <label for="ManagerName" class="form-label">Manager Name</label>
+            <input name="ManagerName" id="ManagerName" value="@Model?.ManagerName" type="text" class="form-control" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Create</button>
+        <a href="/Department/Index" class="btn btn-secondary ms-2">Back to List</a>
+    </form>
+</div>
